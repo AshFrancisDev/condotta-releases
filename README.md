@@ -1,2 +1,2 @@
 # condotta-releases
-Condotta's releases
+Release downloads for Condotta.
